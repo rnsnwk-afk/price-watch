@@ -1,0 +1,13 @@
+# Скопируйте в prices.toml и впишите свои товары
+
+[[item]]
+name = "Наушники"
+url = "https://example.com/headphones"
+below = 45000            # написать, когда цена станет не выше
+
+[[item]]
+name = "Кофе в зёрнах, 1 кг"
+url = "https://example.com/coffee"
+# Если магазин не размечает цену, покажите, где она: число в первых скобках
+pattern = 'class="price">([^<]+)<'
+currency = "KZT"

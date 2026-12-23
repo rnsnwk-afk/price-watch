@@ -1,0 +1,5 @@
+prices.toml
+prices.db
+prices.html
+__pycache__/
+.venv/
